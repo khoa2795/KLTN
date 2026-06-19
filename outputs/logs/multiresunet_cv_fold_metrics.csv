@@ -1,0 +1,6 @@
+fold,checkpoint_path,mean_iou,mean_dice,mean_pixel_accuracy,mean_inference_time_sec,num_trainable_params,num_samples
+1,/home/khoa/KLTN/outputs/checkpoints/multiresunet_fold1_best.pth,0.8290115900761713,0.8949243026838555,0.9827518831423627,0.009612982470600873,7244774,123
+2,/home/khoa/KLTN/outputs/checkpoints/multiresunet_fold2_best.pth,0.8159456835486386,0.8758896534174284,0.9849747836105223,0.009355467544467286,7244774,123
+3,/home/khoa/KLTN/outputs/checkpoints/multiresunet_fold3_best.pth,0.7777815196580119,0.8389530214413301,0.9846376688753973,0.010062170123106983,7244774,122
+4,/home/khoa/KLTN/outputs/checkpoints/multiresunet_fold4_best.pth,0.8037694599842913,0.8710629844821365,0.9822798117262418,0.009812915204240765,7244774,122
+5,/home/khoa/KLTN/outputs/checkpoints/multiresunet_fold5_best.pth,0.7683696089802021,0.8335806897888222,0.9827931083616663,0.009934799565926964,7244774,122

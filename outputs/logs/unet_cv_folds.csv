@@ -1,0 +1,6 @@
+fold,best_epoch,best_val_iou,best_val_dice,best_val_pixel_accuracy,best_val_loss,num_trainable_params,checkpoint_path,train_log_path
+1,146,0.7720444614325113,0.8522389875194891,0.9762765275753611,0.20299026442737114,7760097,outputs/checkpoints/unet_fold1_best.pth,outputs/logs/unet_fold1_train_log.csv
+2,145,0.7465006064593307,0.8289026206101828,0.9776694183427144,0.192854023924688,7760097,outputs/checkpoints/unet_fold2_best.pth,outputs/logs/unet_fold2_train_log.csv
+3,139,0.7392360880726674,0.8222444125863372,0.9776766642195279,0.21499315475220562,7760097,outputs/checkpoints/unet_fold3_best.pth,outputs/logs/unet_fold3_train_log.csv
+4,136,0.6816089026263503,0.7723540419437847,0.9687331807417948,0.29790558189642236,7760097,outputs/checkpoints/unet_fold4_best.pth,outputs/logs/unet_fold4_train_log.csv
+5,131,0.6939713739957966,0.7838424893676258,0.9724738363359795,0.21542120685220742,7760097,outputs/checkpoints/unet_fold5_best.pth,outputs/logs/unet_fold5_train_log.csv

@@ -1,0 +1,2 @@
+model,mean_iou,mean_dice,mean_pixel_accuracy,mean_inference_time_sec,num_trainable_params,num_test_samples
+multiresunet,0.8085076068984365,0.8679276401363033,0.9863156733974334,0.011355246225585073,7239892,62

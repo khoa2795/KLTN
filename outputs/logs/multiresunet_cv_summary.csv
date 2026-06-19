@@ -1,0 +1,2 @@
+model,num_folds,mean_best_val_iou,mean_best_val_dice,mean_best_val_pixel_accuracy,mean_best_val_loss,num_trainable_params
+multiresunet,5,0.7989681073177597,0.8628806872589022,0.9834866545986178,0.0742407336364873,7244774

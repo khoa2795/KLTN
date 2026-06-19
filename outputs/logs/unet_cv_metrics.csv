@@ -1,0 +1,2 @@
+model,num_folds,mean_iou,mean_dice,mean_pixel_accuracy,mean_inference_time_sec,num_trainable_params,num_samples
+unet,5,0.7267734648806984,0.8120067224391508,0.9745733585038217,0.003507365875740861,7760097,612
