@@ -1,0 +1,3 @@
+model,summary_type,num_folds,mean_epoch,mean_train_loss,mean_val_loss,mean_val_iou,mean_val_dice,mean_val_pixel_accuracy,num_trainable_params
+multiresunet,final_epoch_mean,5,150.0,0.0044108934712701,0.08936524869960757,0.778476946073962,0.8437784730077315,0.98222408763539,7244774
+multiresunet,best_epoch_mean,5,112.8,0.00674444437804142,0.07424073363648725,0.7989681073177597,0.8628806872589022,0.9834866545986178,7244774

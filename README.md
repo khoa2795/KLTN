@@ -16,7 +16,7 @@ Detailed alignment note:
 The current repo is organized around a train-first reproduction workflow:
 - the training core under `src/` has been reimplemented to follow `references/original_multiresunet/pytorch/MultiResUNet.py` as closely as practical while remaining standalone
 - reproduction currently prioritizes fresh training logs and checkpoints
-- evaluation, prediction, and the Streamlit app remain available, but they are secondary to the training reproduction pass
+- evaluation and prediction remain available, but they are secondary to the training reproduction pass
 - existing old artifacts under `outputs/` should be treated as stale unless they were generated after the latest reimplementation pass
 
 ## Reproduction Scope
@@ -60,7 +60,6 @@ outputs/
 references/
   original_multiresunet/
 scripts/
-app.py
 multiresunet_workflow.ipynb
 requirements.txt
 README.md
@@ -236,16 +235,6 @@ python src/predict.py \
   --output_dir outputs/predictions/single_eval
 ```
 
-## Streamlit App
-
-```bash
-streamlit run app.py
-```
-
-Modes:
-- Predict only: upload image, show original image, predicted mask, and overlay
-- Evaluate single image: upload image and ground-truth mask, then show IoU, Dice, and Pixel Accuracy
-
 ## Implementation Notes
 
 - All resize calls use `(width, height) = (256, 192)`
@@ -256,7 +245,7 @@ Modes:
 - MultiResUNet uses MultiRes blocks and ResPaths with BatchNorm
 - `MultiResBlock` output channels follow `51, 105, 212, 426, 853`
 - Decoder channel assertions are enforced in `src/models/multiresunet.py`
-- If CUDA is requested but unavailable, the scripts and app fall back to CPU with a warning
+- If CUDA is requested but unavailable, the scripts fall back to CPU with a warning
 - Metric helpers require explicit `from_logits=True/False`
 - Trainable parameter counts are saved in checkpoints and logged in CSV outputs
 

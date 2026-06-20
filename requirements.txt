@@ -6,7 +6,6 @@ matplotlib
 scikit-learn
 tqdm
 pandas
-streamlit
 albumentations
 jupyter
 ipykernel
